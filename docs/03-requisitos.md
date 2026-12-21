@@ -13,4 +13,5 @@
 - RF06: O sistema deve permitir que o dono consulte os clientes cadastrados.
 - RF07: O sistema deve permitir que o dono consulte os horários agendados dos dois barbeiros.
 - RF08: O sistema deve permitir que o dono consulte o faturamento.
-- RF9: O sistema deve permitir que o dono cadastre os serviços e seus preços.
+- RF09: O sistema deve permitir que o dono cadastre os serviços e seus preços.
+- RF10: O sistema deve permitir que o dono marque um atendimento como concluído.

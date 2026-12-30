@@ -5,7 +5,7 @@ Barbershop scheduling API built with Java (work in progress) | Sistema de agenda
 - [x] Documentação: problema, atores, requisitos, regras de negócio e diagrama de classes
 - [x] Classe Servico
 - [x] Classe Cliente
-- [ ] Classe Barbeiro
+- [x] Classe Barbeiro
 - [ ] Classe Agendamento
 - [ ] Banco de dados
 - [ ] Endpoints da API
